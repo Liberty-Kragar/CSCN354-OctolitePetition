@@ -1,0 +1,23 @@
+Roguelike
+Top down, bullet hell style Roguelike in a similar vein as Soul Knight or Enter the Gungeon
+-----
+X 2.5d/top-down perspective/movement
+	X Dodge roll/dash
+X Health system
+X [3 basics, 8 unique] 3< different classes of enemy
+X [12 bosses, 5 minibosses] 2< bosses
+X [10 basic room layouts, 4 trap rooms, 3 Arena layouts,
+   1 Merchant, 1 Portal, 1 Start, 8 Special, 9 Boss] 10 different room layouts (random layout selected from pre-defined list)
+X Some form of XP/level up system
+	X Unlock special skills with level ups
+		X Skill tree with skill points
+X 6< different weapons
+	X 4< ranged weapons
+	X 2< melee weapons
+X [4 Finished, 1 In-Progress] 2< "classes"
+	X Each class would have alternative level up systems and base stats
+X Consumables (healing potions, etc.)
+X Currency
+	X Shop system
+		X Procedurally generated inventory for shop
+X Save/load persistence to pause the game and continue from point later.

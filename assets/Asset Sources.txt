@@ -1,0 +1,70 @@
+Music
+-----
+- Octopath Traveler 0
+	- Returning All to Nil
+- Octopath Traveler: Champions of the Continent
+	- Boss Themes
+		- Those Who Inherit the Black Flame
+		- Sail, the Fallen
+		- The Dreadwrought One
+		- The Dreadwrought One -Salvation-
+	- Dungeon Themes
+		- Fallen's Tower
+		- The Realm Divine
+- Octopath Traveler 1
+	- Dungeon Themes
+		- The Gate of Finis
+- Octopath Traveler 2
+	- Critical Clash 2
+- Look Outside
+	- Boss Themes
+		- Comatus
+		- Outside the Window
+		- Run Away
+	- Dungeon Themes
+		- Anxiety Release
+		- Exposure
+		- Lethargy
+	- Menu Themes
+		- The Window
+- Iconoclasts
+	- Boss Themes
+		- Duel
+
+SFX
+-----
+- Look Outside
+	- Beam Charge
+	- Beam Shoot
+	- Chromatic Beam
+	- Gaze Shine
+- Mega Man Zero
+	- Warning
+	- Buster
+	- Dash
+	- Item Get
+	- Select
+	- Small Crystal
+	- Small Heal
+	- Teleport
+- Mega Man ZX
+	- Heavy Laser
+- Sonic 3
+	- Beam Charge
+	- Beam Fire
+	- Crush
+	- Electric
+	- Explosion
+	- Launch
+- Terraria
+	- Boss Roar
+- Generic
+	- Player Hurt
+	- Player Shoot
+
+Sprites
+-----
+- Octopath Traveler: Champions of the Continent
+	- player_priest_sheet
+	- player_scholar_sheet
+	-

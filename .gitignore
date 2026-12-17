@@ -1,0 +1,23 @@
+# Build output: only the finished game folder (dist/Octolite) is kept
+dist/*
+!dist/Octolite/
+build/
+*.spec
+*.zip
+# (PyInstaller's bundled standard library: the .exe needs it)
+!dist/Octolite/_internal/base_library.zip
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+.idea/
+
+# Player data (written next to the game at runtime)
+savegame.json
+savegame.json.tmp
+profile.json
+profile.json.tmp
+
+# Assets the game doesn't use
+assets/Music/Unused Themes/
